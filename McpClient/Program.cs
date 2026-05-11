@@ -184,6 +184,7 @@ async IAsyncEnumerable<OllamaChunk> StreamOllama(
         model = "qwen3.5:0.8b",
         messages = messages,
         tools = tools,
+        think = true,
         stream = true
     };
 
